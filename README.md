@@ -11,6 +11,8 @@ that lets many people (and many agents) ship skills into a shared, governed cata
 
 > **Access:** The repo is public — the recommended install below (a plain `git clone` over HTTPS) works with no token, SSH key, or collaborator access. You only need GitHub collaborator access to contribute (push changes / `polym publish`).
 
+> **中文上手指南 / Chinese onboarding guide:** [`ONBOARDING.zh-CN.md`](ONBOARDING.zh-CN.md)
+
 ### Recommended — plain HTTPS clone (no credentials needed)
 
 ```bash
